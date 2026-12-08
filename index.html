@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maria Billig /dev — Transformando ideias em experiências digitais</title>
+  <meta name="description" content="Desenvolvimento web, criação de sites, landing pages e experiências digitais modernas com foco em design editorial e performance." />
+  
+  <!-- Google Fonts: Space Grotesk, Inter e JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  
+  <!-- Arquivo CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background Grade Digital e Brilho Discreto -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="ambient-glow top-glow" aria-hidden="true"></div>
+
+  <!-- Navegação -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#inicio" class="brand-logo">
+        <span class="code-bracket">&lt;</span>Maria Billig <span class="code-bracket">/</span><span class="brand-accent">dev</span><span class="code-bracket">&gt;</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#sobre">Sobre</a>
+        <a href="#solucoes">Soluções</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#processo">Processo</a>
+        <a href="#contato" class="btn btn-sm btn-outline">Iniciar projeto</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge-mono">
+            <span class="status-dot"></span>
+            <span>DESENVOLVIMENTO WEB &amp; FRONT-END</span>
+          </div>
+
+          <h1 class="hero-title">
+            Transformando ideias em <span class="text-gradient">experiências digitais.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Crio sites, landing pages e interfaces modernas que unem estética editorial, arquitetura limpa e clareza estratégica para posicionar marcas e negócios na web.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contato" class="btn btn-primary">Solicitar orçamento</a>
+            <a href="#projetos" class="btn btn-secondary">Explorar projetos</a>
+          </div>
+
+          <div class="hero-stack">
+            <span class="stack-label">// Stack principal:</span>
+            <div class="stack-tags">
+              <span>HTML5</span>
+              <span>CSS3 / Modern UI</span>
+              <span>JavaScript</span>
+              <span>Design Responsivo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card Interativo: Alternador Código vs Preview UI -->
+        <div class="hero-visual">
+          <div class="editor-window">
+            <div class="editor-header">
+              <div class="window-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="mode-switcher" role="tablist">
+                <button class="mode-btn active" data-mode="code" role="tab" aria-selected="true">&lt;Código /&gt;</button>
+                <button class="mode-btn" data-mode="preview" role="tab" aria-selected="false">Preview UI</button>
+              </div>
+            </div>
+
+            <!-- Visão Código -->
+            <div class="editor-body" id="codeView">
+<pre><code><span class="c-muted">// maria-billig.dev — arquitetura digital</span>
+<span class="c-keyword">const</span> <span class="c-var">experienciaDigital</span> = {
+  <span class="c-prop">autora</span>: <span class="c-str">'Maria Billig'</span>,
+  <span class="c-prop">posicionamento</span>: <span class="c-str">'Web &amp; Front-end'</span>,
+  <span class="c-prop">pilares</span>: [
+    <span class="c-str">'Design editorial limpo'</span>,
+    <span class="c-str">'Código semântico e escalável'</span>,
+    <span class="c-str">'Foco em conversão e clareza'</span>
+  ],
+  <span class="c-fn">construir</span>(<span class="c-var">ideia</span>) {
+    <span class="c-keyword">return</span> <span class="c-str">`Solução sob medida para ${<span class="c-var">ideia</span>}`</span>;
+  }
+};</code></pre>
+            </div>
+
+            <!-- Visão Preview UI -->
+            <div class="editor-body hidden" id="previewView">
+              <div class="ui-mockup-preview">
+                <div class="mockup-tag">LANDING PAGE DE ALTA CONVERSÃO</div>
+                <h3>Sua marca com presença digital autêntica</h3>
+                <p>Hierarquia visual pensada para guiar a atenção do visitante desde o primeiro segundo.</p>
+                <div class="mockup-metrics">
+                  <div class="metric-box">
+                    <span class="metric-code">100%</span>
+                    <span class="metric-desc">Responsivo</span>
+                  </div>
+                  <div class="metric-box">
+                    <span class="metric-code">UI/UX</span>
+                    <span class="metric-desc">Sob medida</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE SECTION -->
+    <section id="sobre" class="section">
+      <div class="container about-grid">
+        <!-- Moldura para Fotografia Real da Desenvolvedora -->
+        <div class="about-photo-wrapper">
+          <div class="photo-frame">
+            <!-- SUBSTITUA O BLOCO ABAIXO PELA SUA TAG <img src="sua-foto.jpg" alt="Maria Billig"> -->
+            <div class="photo-placeholder">
+            <img src="img/fotoprofissional (2).jpeg" alt="Maria Billig">
+            </div>
+            <div class="frame-corner top-left"></div>
+            <div class="frame-corner bottom-right"></div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="section-eyebrow">// SOBRE MIM</span>
+          <h2 class="section-title">Código com intenção estética e visão estratégica.</h2>
+          <p class="section-text">
+            Sou <strong>Maria Billig</strong>, desenvolvedora web e Front-end em constante evolução, dedicada a construir pontes entre design moderno e engenharia de interface.
+          </p>
+          <p class="section-text">
+            Acredito que um site não deve parecer um template genérico. Cada projeto é desenhado e codificado do zero para refletir a personalidade do negócio, garantindo leitura fluida, carregamento ágil e navegação intuitiva em qualquer dispositivo.
+          </p>
+
+          <div class="pillars-list">
+            <div class="pillar-item">
+              <span class="pillar-num">01</span>
+              <div>
+                <h4>Estética Editorial</h4>
+                <p>Tipografia bem definida, contraste equilibrado e respiro visual.</p>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-num">02</span>
+              <div>
+                <h4>Desenvolvimento Limpo</h4>
+                <p>Estrutura semântica em HTML, CSS e JavaScript puro ou moderno.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOLUÇÕES SECTION -->
+    <section id="solucoes" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">// DIGITAL SOLUTIONS</span>
+          <h2 class="section-title">Como posso ajudar o seu negócio</h2>
+          <p class="section-lead">Soluções web sob medida para profissionais, marcas e empreendedores que buscam presença digital sólida.</p>
+        </div>
+
+        <div class="cards-grid">
+          <!-- Card 1 -->
+          <article class="service-card">
+            <div class="card-top">
+              <span class="card-index">01</span>
+              <span class="card-tag">CONVERSÃO</span>
+            </div>
+            <h3>Landing Pages Estratégicas</h3>
+            <p>Páginas focadas em apresentar um serviço, produto ou lançamento com narrativa clara, velocidade e chamada para ação objetiva.</p>
+            <ul class="card-features">
+              <li>Design exclusivo alinhado à sua marca</li>
+              <li>Otimização para dispositivos móveis</li>
+              <li>Integração com WhatsApp e formulários</li>
+            </ul>
+            <button class="btn-link select-service" data-service="Landing Page Estratégica">
+              Solicitar este serviço <span>&rarr;</span>
+            </button>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="service-card featured">
+            <div class="card-top">
+              <span class="card-index">02</span>
+              <span class="card-tag">POSICIONAMENTO</span>
+            </div>
+            <h3>Sites Institucionais</h3>
+            <p>Presença digital completa para consolidar a autoridade da sua empresa, apresentar portfólio, equipe e canais de atendimento.</p>
+            <ul class="card-features">
+              <li>Arquitetura de informação organizada</li>
+              <li>SEO técnico estrutural (HTML semântico)</li>
+              <li>Identidade visual consistente em todas as telas</li>
+            </ul>
+            <button class="btn-link select-service" data-service="Site Institucional">
+              Solicitar este serviço <span>&rarr;</span>
+            </button>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="service-card">
+            <div class="card-top">
+              <span class="card-index">03</span>
+              <span class="card-tag">FRONT-END</span>
+            </div>
+            <h3>Interfaces &amp; Portfólios</h3>
+            <p>Desenvolvimento Front-end fiel ao layout para designers, criadores e projetos que exigem micro-interações sutis e acabamento refinado.</p>
+            <ul class="card-features">
+              <li>Código limpo, modular e bem documentado</li>
+              <li>Animações fluidas sem pesar na performance</li>
+              <li>Fidelidade pixel-perfect</li>
+            </ul>
+            <button class="btn-link select-service" data-service="Interface / Portfólio Front-end">
+              Solicitar este serviço <span>&rarr;</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETOS SECTION -->
+    <section id="projetos" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">// PROJECT SHOWCASE</span>
+          <h2 class="section-title">Projetos Conceituais</h2>
+          <p class="section-lead">Estudos de caso e conceitos visuais criados como projetos autorais para demonstrar direção de arte e desenvolvimento Front-end.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Projeto 1: Symons Artes -->
+          <article class="project-card" data-project="0">
+            <div class="project-mockup mockup-studio">
+              <div class="browser-bar"><span></span><span></span><span></span></div>
+              <div class="mockup-screen">
+                <span class="m-badge">PROJETO CONCEITUAL • PERSONALIZADOS</span>
+                <h4>Symons Artes</h4>
+                <div class="m-line"></div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span>PROJETO AUTORAL</span>
+                <span>HTML • CSS • JS</span>
+              </div>
+              <h3>Symons Artes — Vitrine de Personalizados</h3>
+              <p>Projeto conceitual focado em destacar produtos personalizados, organização de categorias e navegação clara para encomendas.</p>
+              <button class="btn-text open-modal" data-project="0">Ver detalhes técnicos &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Projeto 2: MB Estética Avançada -->
+          <article class="project-card" data-project="1">
+            <div class="project-mockup mockup-fintech">
+              <div class="browser-bar"><span></span><span></span><span></span></div>
+              <div class="mockup-screen">
+                <span class="m-badge">PROJETO CONCEITUAL • ESTÉTICA</span>
+                <h4>MB Estética Avançada</h4>
+                <div class="m-grid-boxes">
+                  <div></div><div></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span>PROJETO AUTORAL</span>
+                <span>UI DESIGN • FRONT-END</span>
+              </div>
+              <h3>MB Estética Avançada — Página de Clínica</h3>
+              <p>Projeto conceitual voltado para serviços estéticos, com apresentação limpa de tratamentos, hierarquia visual elegante e foco em contato.</p>
+              <button class="btn-text open-modal" data-project="1">Ver detalhes técnicos &rarr;</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESSO SECTION -->
+    <section id="processo" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">// BEHIND THE CODE</span>
+          <h2 class="section-title">Como funciona cada projeto</h2>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step">
+            <span class="step-number">01</span>
+            <h3>Briefing &amp; Estratégia</h3>
+            <p>Entendimento do seu objetivo, público e referências visuais para definir a estrutura ideal da página.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-number">02</span>
+            <h3>Direção Visual &amp; UI</h3>
+            <p>Organização da hierarquia de conteúdo, tipografia, paleta de cores e prototipação da experiência.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-number">03</span>
+            <h3>Desenvolvimento</h3>
+            <p>Codificação limpa e responsiva, garantindo que o site funcione perfeitamente em desktop e mobile.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-number">04</span>
+            <h3>Revisão &amp; Lançamento</h3>
+            <p>Testes finais de performance, ajustes de detalhe e suporte para colocar sua página no ar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO SECTION -->
+    <section id="contato" class="section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-eyebrow">// VAMOS CONVERSAR</span>
+          <h2 class="section-title">Pronta para tirar sua ideia do papel.</h2>
+          <p class="section-text">
+            Tem um projeto em mente ou precisa renovar sua presença na web? Envie os detalhes ao lado ou fale diretamente pelos meus canais.
+          </p>
+
+          <div class="direct-channels">
+            <div class="channel-box">
+              <span class="channel-label">E-MAIL PROFISSIONAL</span>
+              <div class="email-copy-row">
+                <span id="emailText">contato@mariabillig.dev</span>
+                <button type="button" id="copyEmailBtn" class="btn-copy">Copiar</button>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" class="social-pill">WhatsApp</a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-pill">LinkedIn</a>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-pill">GitHub</a>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-pill">Instagram</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Seu nome</label>
+            <input type="text" id="name" name="name" placeholder="Como posso te chamar?" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Seu e-mail</label>
+            <input type="email" id="email" name="email" placeholder="voce@empresa.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="service">Qual solução você procura?</label>
+            <select id="service" name="service">
+              <option value="Landing Page Estratégica">Landing Page Estratégica</option>
+              <option value="Site Institucional">Site Institucional</option>
+              <option value="Interface / Portfólio Front-end">Interface / Portfólio Front-end</option>
+              <option value="Outro projeto web">Outro projeto web</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Sobre o projeto</label>
+            <textarea id="message" name="message" rows="4" placeholder="Conte brevemente sobre o seu negócio e o que você precisa..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Enviar mensagem</button>
+          <p class="form-feedback" id="formFeedback" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <span class="brand-logo">
+          <span class="code-bracket">&lt;</span>Maria Billig <span class="code-bracket">/</span><span class="brand-accent">dev</span><span class="code-bracket">&gt;</span>
+        </span>
+        <p class="footer-tagline">Transformando ideias em experiências digitais.</p>
+      </div>
+      <p class="footer-copy">&copy; <span id="currentYear"></span> Maria Billig /dev. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- MODAL DE DETALHES DO PROJETO -->
+  <div class="modal-backdrop hidden" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModal" aria-label="Fechar detalhes">&times;</button>
+      <span class="section-eyebrow" id="modalCategory">// PROJETO CONCEITUAL</span>
+      <h3 id="modalTitle">Título do Projeto</h3>
+      <p id="modalDescription">Descrição detalhada.</p>
+      <div class="modal-specs" id="modalSpecs"></div>
+      <div class="modal-footer">
+        <a href="#contato" class="btn btn-primary" id="modalCta">Quero um projeto nesse estilo</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Arquivo JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
